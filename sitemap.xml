@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:16:28+00:00</lastmod>
+    <lastmod>2026-12-17T14:23:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:16:28+00:00</lastmod>
+    <lastmod>2026-12-17T14:23:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:16:28+00:00</lastmod>
+    <lastmod>2026-12-17T14:23:49+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/16_inch_carbon_disc_wheels_3_spokes_wheels.html</loc>
+    <lastmod>2026-12-17T12:46:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/16_inch_carbon_disc_wheels_3_spokes_wheels.jpg</image:loc>
+      <image:title>Looking for 16-Inch Carbon Wheels? Compare These Three-Spoke Discs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_fishing_rod_combo_with_5_2_1_gear.html</loc>
+    <lastmod>2026-12-17T11:04:43+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_fishing_rod_combo_with_5_2_1_gear.jpg</image:loc>
+      <image:title>Sougayilang Fishing Rod Combo — Design, Gear Ratio and Key Details</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/speedone_26inch_dirt_jump_bike_frame_aluminum.html</loc>
@@ -59,22 +75,6 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://outdoor.sengkunidev.web.id/p/16_inch_carbon_disc_wheels_3_spokes_wheels.html</loc>
-    <lastmod>2026-12-17T12:46:09+00:00</lastmod>
-    <image:image>
-      <image:loc>https://outdoor.sengkunidev.web.id/images/16_inch_carbon_disc_wheels_3_spokes_wheels.jpg</image:loc>
-      <image:title>Looking for 16-Inch Carbon Wheels? Compare These Three-Spoke Discs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_fishing_rod_combo_with_5_2_1_gear.html</loc>
-    <lastmod>2026-12-17T11:04:43+00:00</lastmod>
-    <image:image>
-      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_fishing_rod_combo_with_5_2_1_gear.jpg</image:loc>
-      <image:title>Sougayilang Fishing Rod Combo — Design, Gear Ratio and Key Details</image:title>
     </image:image>
   </url>
   <url>
