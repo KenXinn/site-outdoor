@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T15:59:15+00:00</lastmod>
+    <lastmod>2026-12-18T02:23:50+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T15:59:15+00:00</lastmod>
+    <lastmod>2026-12-18T02:23:50+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T15:59:15+00:00</lastmod>
+    <lastmod>2026-12-18T02:23:50+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/milltek_sport_exhaust_tip_304_stainless_steel.html</loc>
+    <lastmod>2026-12-17T21:01:05+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/milltek_sport_exhaust_tip_304_stainless_steel.jpg</image:loc>
+      <image:title>Looking for an Angled Exhaust Tip? Check Out This Milltek Sport 304 Stainless Tip</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/meroca_carbon_fibre_road_wheelset.html</loc>
+    <lastmod>2026-12-17T17:00:43+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/meroca_carbon_fibre_road_wheelset.jpg</image:loc>
+      <image:title>MEROCA Carbon Fibre Road Wheelset — What You Should Know</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/16_inch_carbon_disc_wheels_3_spokes_wheels.html</loc>
