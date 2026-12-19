@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-18T14:23:59+00:00</lastmod>
+    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-18T14:23:59+00:00</lastmod>
+    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-18T14:23:59+00:00</lastmod>
+    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/cosmic_elite_ust_700c_alloy_wheels_road_bicycle.html</loc>
+    <lastmod>2026-12-18T20:54:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/cosmic_elite_ust_700c_alloy_wheels_road_bicycle.jpg</image:loc>
+      <image:title>Cosmic ELITE 700C Alloy Road Bike Wheels — Design and Fit Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/tideace_ultra_light_carbon_gravel_frame_with.html</loc>
+    <lastmod>2026-12-18T19:06:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/tideace_ultra_light_carbon_gravel_frame_with.jpg</image:loc>
+      <image:title>Tideace Ultra-Light Carbon Gravel Frame: Strong Value at This Price</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/26_inch_steel_frame_shock_fork_plus_shock.html</loc>
