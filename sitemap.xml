@@ -3,15 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
+    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
+    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-19T02:23:56+00:00</lastmod>
+    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/spcycle_tr032_aero_carbon_track_bike_frame_modern.html</loc>
+    <lastmod>2026-12-19T03:05:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/spcycle_tr032_aero_carbon_track_bike_frame_modern.jpg</image:loc>
+      <image:title>Build Faster: Spcycle TR032 Aero Carbon Track Bike Frame</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/cosmic_elite_ust_700c_alloy_wheels_road_bicycle.html</loc>
@@ -43,6 +51,14 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/xtep_shyft_1_0_running_shoes_men_2025_marathon.jpg</image:loc>
       <image:title>Looking for Men&#x27;s Running Shoes? Check Out Xtep Shyft 1.0</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sava_a7l_pro_carbon_road_bike_24_speed_shimano.html</loc>
+    <lastmod>2026-12-18T03:04:23+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sava_a7l_pro_carbon_road_bike_24_speed_shimano.jpg</image:loc>
+      <image:title>SAVA A7L Pro Carbon Road Bike Buyer&#x27;s Guide Before You Buy</image:title>
     </image:image>
   </url>
   <url>
@@ -123,14 +139,6 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://outdoor.sengkunidev.web.id/p/sava_a7l_pro_carbon_road_bike_24_speed_shimano.html</loc>
-    <lastmod>2026-12-18T03:04:23+00:00</lastmod>
-    <image:image>
-      <image:loc>https://outdoor.sengkunidev.web.id/images/sava_a7l_pro_carbon_road_bike_24_speed_shimano.jpg</image:loc>
-      <image:title>SAVA A7L Pro Carbon Road Bike Buyer&#x27;s Guide Before You Buy</image:title>
     </image:image>
   </url>
   <url>
