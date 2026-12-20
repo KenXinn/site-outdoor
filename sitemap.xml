@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
+    <lastmod>2026-12-20T02:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
+    <lastmod>2026-12-20T02:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-19T14:26:34+00:00</lastmod>
+    <lastmod>2026-12-20T02:23:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/spcycle_29er_full_suspension_carbon_mtb_frame.html</loc>
+    <lastmod>2026-12-20T01:06:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/spcycle_29er_full_suspension_carbon_mtb_frame.jpg</image:loc>
+      <image:title>Looking for a 29er MTB Frame? Spcycle Carbon Full-Suspension Frame</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/carbon_ocean_boat_casting_rod.html</loc>
+    <lastmod>2026-12-19T22:53:13+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/carbon_ocean_boat_casting_rod.jpg</image:loc>
+      <image:title>Carbon Ocean Boat Casting Rod Review: Strong Offshore Value</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/spcycle_tr032_aero_carbon_track_bike_frame_modern.html</loc>
@@ -139,6 +155,22 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/new_700c_6560mm_wave_road_bike_ud_full.html</loc>
+    <lastmod>2026-12-19T19:02:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/new_700c_6560mm_wave_road_bike_ud_full.jpg</image:loc>
+      <image:title>Affordable 700C Wave Road Bike Review: What To Check First</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/joystar_kids_freestyle_bmx_bike.html</loc>
+    <lastmod>2026-12-19T14:59:30+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/joystar_kids_freestyle_bmx_bike.jpg</image:loc>
+      <image:title>JOYSTAR Kids Freestyle BMX Bike — Design, Features and Sizes Explained</image:title>
     </image:image>
   </url>
   <url>
