@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-21T14:23:52+00:00</lastmod>
+    <lastmod>2026-12-22T02:23:48+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-21T14:23:52+00:00</lastmod>
+    <lastmod>2026-12-22T02:23:48+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-21T14:23:52+00:00</lastmod>
+    <lastmod>2026-12-22T02:23:48+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/rax_men_women_running_shoes_breathable_lightweight.html</loc>
+    <lastmod>2026-12-21T23:06:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/rax_men_women_running_shoes_breathable_lightweight.jpg</image:loc>
+      <image:title>RAX Men Women Running Shoes Breathable Lightweight — What You Should Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/new_men_s_walking_shoes_waterproof_non_slip_shorts.html</loc>
+    <lastmod>2026-12-21T19:04:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/new_men_s_walking_shoes_waterproof_non_slip_shorts.jpg</image:loc>
+      <image:title>Before You Buy Men&#x27;s Waterproof Hiking Shoes: Buyer&#x27;s Guide #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/tideace_carbon_gravel_bike_frameset.html</loc>
