@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
+    <lastmod>2026-12-27T14:23:50+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
+    <lastmod>2026-12-27T14:23:50+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
+    <lastmod>2026-12-27T14:23:50+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_2_piece_spinning_fishing_rod_reel.html</loc>
+    <lastmod>2026-12-27T13:13:30+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_2_piece_spinning_fishing_rod_reel.jpg</image:loc>
+      <image:title>Sougayilang 2-Piece Spinning Fishing Rod Reel Combo — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/full_carbon_fiber_road_bike_105_groupset_24.html</loc>
+    <lastmod>2026-12-27T11:00:56+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/full_carbon_fiber_road_bike_105_groupset_24.jpg</image:loc>
+      <image:title>Full Carbon Road Bike 105 Buyer&#x27;s Guide Before You Buy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/new_adult_electric_bike_350w_motor_36_48v_10_25ah.html</loc>
@@ -379,6 +395,30 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/bxt_t1000_carbon_mtb_bike_frame_29er_udh.html</loc>
+    <lastmod>2026-12-27T10:55:27+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/bxt_t1000_carbon_mtb_bike_frame_29er_udh.jpg</image:loc>
+      <image:title>BXT T1000 Carbon MTB Bike Frame 29er UDH — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/men_shoes_sneakers_breathable_mesh_slip_on_running.html</loc>
+    <lastmod>2026-12-27T09:07:05+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/men_shoes_sneakers_breathable_mesh_slip_on_running.jpg</image:loc>
+      <image:title>Men&#x27;s Breathable Mesh Slip-On Running Shoes — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/joystar_kids_electric_mountain_bike_shorts.html</loc>
+    <lastmod>2026-12-27T07:04:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/joystar_kids_electric_mountain_bike_shorts.jpg</image:loc>
+      <image:title>Looking for a Kids Electric Mountain Bike? Check Out JOYSTAR #Shorts</image:title>
     </image:image>
   </url>
   <url>
