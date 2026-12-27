@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-26T14:23:41+00:00</lastmod>
+    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-26T14:23:41+00:00</lastmod>
+    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-26T14:23:41+00:00</lastmod>
+    <lastmod>2026-12-27T02:24:06+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/new_adult_electric_bike_350w_motor_36_48v_10_25ah.html</loc>
+    <lastmod>2026-12-27T01:08:18+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/new_adult_electric_bike_350w_motor_36_48v_10_25ah.jpg</image:loc>
+      <image:title>Looking for an Adult Electric Bike? Compare This 350W Option</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/x8_e_bike_16_inch_foldable_electric_bike_800w.html</loc>
+    <lastmod>2026-12-26T21:17:52+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/x8_e_bike_16_inch_foldable_electric_bike_800w.jpg</image:loc>
+      <image:title>Looking for a Foldable E-Bike? Check Out This X8 800W Model</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/rre_79_falcon_electric_off_road_bike.html</loc>
@@ -363,6 +379,30 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/joystar_brockway_kids_freestyle_bmx_bike_shorts.html</loc>
+    <lastmod>2026-12-26T19:04:03+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/joystar_brockway_kids_freestyle_bmx_bike_shorts.jpg</image:loc>
+      <image:title>JOYSTAR Brockway Kids BMX Bike: Freestyle Value at $162.49 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/flextail_zero_pump_2_ultralight_inflator.html</loc>
+    <lastmod>2026-12-26T18:59:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/flextail_zero_pump_2_ultralight_inflator.jpg</image:loc>
+      <image:title>Flextail Zero Pump 2 — Design, Build and Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/aaq_light_bee_2_electric_motocross.html</loc>
+    <lastmod>2026-12-26T18:51:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/aaq_light_bee_2_electric_motocross.jpg</image:loc>
+      <image:title>AAQ Light Bee 2 Electric Motocross Bike — Design and Features Explained</image:title>
     </image:image>
   </url>
   <url>
