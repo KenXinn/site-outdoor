@@ -1,0 +1,28 @@
+# Sengkuni Outdoor Gear
+> Practical reviews of camping equipment, fitness gear, cycling accessories, and outdoor essentials.
+
+## Feeds & Indexing
+- Homepage: https://outdoor.sengkunidev.web.id/
+- XML Sitemap: https://outdoor.sengkunidev.web.id/sitemap.xml
+- RSS Feed: https://outdoor.sengkunidev.web.id/feed.xml
+- About: https://outdoor.sengkunidev.web.id/about.html
+
+## Featured Articles
+- [ShineTrip Portable Stainless Steel Wood Stove — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/shinetrip_portable_stainless_steel_wood_stove.html)
+- [Portable Bullet Ice Maker Buyer's Guide and Overview](https://outdoor.sengkunidev.web.id/p/portable_self_cleaning_bullet_ice_maker.html)
+- [Portable Infrared Camping Heater Stove: Strong Value at $46.19](https://outdoor.sengkunidev.web.id/p/portable_infrared_camping_heating_stove.html)
+- [Large Wet Dry Gym Travel Bag — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/large_wet_dry_gym_travel_bag.html)
+- [H10 Screenless Fitness Bracelet: Strong Value for Everyday Tracking](https://outdoor.sengkunidev.web.id/p/h10_screenless_fitness_smart_bracelet.html)
+- [Stay Warm Outdoors with the WESTTUNE 3500W Outdoor Stove Heater](https://outdoor.sengkunidev.web.id/p/westtune_3500w_outdoor_stove_heater.html)
+- [Portable Camping Light Upgrade: Naturehike Folding Rechargeable Floodlight](https://outdoor.sengkunidev.web.id/p/naturehike_compact_rechargeable_folding_floodlight.html)
+- [Golf Laser Rangefinder With Slope: Strong Value for the Price](https://outdoor.sengkunidev.web.id/p/golf_laser_rangefinder_with_slope.html)
+- [Train Smarter with the Garmin Forerunner 265 GPS Running Watch](https://outdoor.sengkunidev.web.id/p/garmin_forerunner_265_gps_running_watch.html)
+- [E3500 Rechargeable Camping Tent Light — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/e3500_rechargeable_camping_tent_light.html)
+- [REVASRI Rechargeable Golf Laser Rangefinder — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/revasri_rechargeable_golf_laser_rangefinder.html)
+- [Looking for a Large Fitness Backpack? Check This Layered Computer Bag](https://outdoor.sengkunidev.web.id/p/large_capacity_layered_fitness_backpack.html)
+- [Looking for a Mini Bike Air Compressor? Compare the A3Nano](https://outdoor.sengkunidev.web.id/p/a3nano_mini_bike_air_compressor.html)
+- [Smart Fitness Watch with Calls for Easier Daily Tracking](https://outdoor.sengkunidev.web.id/p/smart_fitness_watch_with_calls.html)
+- [Portable Bullet Ice Maker — Design, Features and Key Details Explained](https://outdoor.sengkunidev.web.id/p/portable_bullet_ice_maker_machine.html)
+- [Naturehike Folding Charcoal Picnic Grill Buyer’s Guide](https://outdoor.sengkunidev.web.id/p/naturehike_folding_charcoal_picnic_grill.html)
+- [Blackview Waterproof Fitness Smartwatch — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/blackview_waterproof_fitness_smartwatch.html)
+- [Alogfire 3-in-1 Camping Fire Pit — Is It Actually Worth It?](https://outdoor.sengkunidev.web.id/p/alogfire_3_in_1_camping_fire_pit.html)
