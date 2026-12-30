@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
+    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
+    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
+    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/electric_bike_350w_42v_12ah_30ah_battery_7_speed.html</loc>
+    <lastmod>2026-12-30T13:00:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/electric_bike_350w_42v_12ah_30ah_battery_7_speed.jpg</image:loc>
+      <image:title>350W Electric Bike Review: 7-Speed Value at $475.69</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_surf_fishing_rod_reel_combo_3_sections_shorts.html</loc>
+    <lastmod>2026-12-30T11:16:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_surf_fishing_rod_reel_combo_3_sections_shorts.jpg</image:loc>
+      <image:title>Sougayilang Surf Fishing Rod Reel Combo — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/couple_carbon_plate_running_shoes_ultra_light_shorts.html</loc>
@@ -475,6 +491,78 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/26_inch_21_speed_folding_mountain_bike.html</loc>
+    <lastmod>2026-12-30T10:47:59+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/26_inch_21_speed_folding_mountain_bike.jpg</image:loc>
+      <image:title>26-Inch Folding Mountain Bike Buyer’s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_dc_baitcasting_reel_carbon_fishing.html</loc>
+    <lastmod>2026-12-30T09:16:16+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_dc_baitcasting_reel_carbon_fishing.jpg</image:loc>
+      <image:title>A Complete Starter Setup? Sougayilang DC Baitcasting Reel &amp; Carbon Fishing Rod</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/twitter_aurora_rs_22s_hydraulic_disc_road_bike.html</loc>
+    <lastmod>2026-12-30T07:18:45+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/twitter_aurora_rs_22s_hydraulic_disc_road_bike.jpg</image:loc>
+      <image:title>$899 Twitter Aurora RS-22S 700C Hydraulic Disc Road Bike Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/rujixu_crossdtxt_mountain_bike_wheel_set.html</loc>
+    <lastmod>2026-12-30T07:14:47+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/rujixu_crossdtxt_mountain_bike_wheel_set.jpg</image:loc>
+      <image:title>Mountain Bike Wheel Upgrade? RUJIXU CROSSDTXT Straight-Pull Wheel Set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/carbon_gravel_bike_with_hydraulic_discs_shorts.html</loc>
+    <lastmod>2026-12-30T06:57:13+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/carbon_gravel_bike_with_hydraulic_discs_shorts.jpg</image:loc>
+      <image:title>Carbon Gravel Bike — Design, Build and Key Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/49cc_four_stroke_kids_dirt_bike.html</loc>
+    <lastmod>2026-12-30T04:49:30+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/49cc_four_stroke_kids_dirt_bike.jpg</image:loc>
+      <image:title>Looking for a Kids Dirt Bike? Check Out This 49cc Pit Bike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/26_inch_foldable_electric_mountain_bike.html</loc>
+    <lastmod>2026-12-30T04:48:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/26_inch_foldable_electric_mountain_bike.jpg</image:loc>
+      <image:title>26-Inch Foldable Electric Mountain Bike — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/2000w_adult_electric_dirt_bike.html</loc>
+    <lastmod>2026-12-30T04:47:03+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/2000w_adult_electric_dirt_bike.jpg</image:loc>
+      <image:title>Tackle Off-Road Trails with the 2000W Adult Electric Dirt Bike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_carp_fishing_combo_kit.html</loc>
+    <lastmod>2026-12-30T03:16:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/sougayilang_carp_fishing_combo_kit.jpg</image:loc>
+      <image:title>Sougayilang Carp Fishing Combo Review: Versatile Gear for the Price</image:title>
     </image:image>
   </url>
   <url>
