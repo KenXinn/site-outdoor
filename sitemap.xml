@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-29T14:24:00+00:00</lastmod>
+    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-29T14:24:00+00:00</lastmod>
+    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-29T14:24:00+00:00</lastmod>
+    <lastmod>2026-12-30T02:23:47+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/couple_carbon_plate_running_shoes_ultra_light_shorts.html</loc>
+    <lastmod>2026-12-30T00:58:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/couple_carbon_plate_running_shoes_ultra_light_shorts.jpg</image:loc>
+      <image:title>Carbon Plate Running Shoes — Design, Build and Key Features Explained #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/6500w_60v_electric_off_road_bike.html</loc>
+    <lastmod>2026-12-29T22:50:40+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/6500w_60v_electric_off_road_bike.jpg</image:loc>
+      <image:title>6500W 60V Electric Off-Road Bike Review: Big Performance for $719.69</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/sougayilang_spinning_fishing_rod_and_reel_full_kit_shorts.html</loc>
@@ -459,6 +475,22 @@
     <image:image>
       <image:loc>https://outdoor.sengkunidev.web.id/images/bravmack_fishing_rod_and_reel_combo.jpg</image:loc>
       <image:title>BRAVMACK Fishing Rod and Reel Combo Review: Practical Value at $28.89</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/tsunami_snm300_700c_fixie_frameset.html</loc>
+    <lastmod>2026-12-29T21:18:03+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/tsunami_snm300_700c_fixie_frameset.jpg</image:loc>
+      <image:title>TSUNAMI SNM300 700C Fixie Frameset — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/lightweight_700c_disc_brake_road_bike.html</loc>
+    <lastmod>2026-12-29T19:07:47+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/lightweight_700c_disc_brake_road_bike.jpg</image:loc>
+      <image:title>Lightweight 700C Disc Brake Road Bike — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
