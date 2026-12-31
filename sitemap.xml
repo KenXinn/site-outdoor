@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/kids_7_speed_mountain_bike.html</loc>
+    <lastmod>2026-12-31T11:07:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/kids_7_speed_mountain_bike.jpg</image:loc>
+      <image:title>Looking for a Kids Mountain Bike? Check Out This 7-Speed Bike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/48v20ah_lithium_battery_urban_leisure_electric_shorts.html</loc>
+    <lastmod>2026-12-31T10:49:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/48v20ah_lithium_battery_urban_leisure_electric_shorts.jpg</image:loc>
+      <image:title>48V 20Ah Lithium Battery for Urban E-Bikes — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/running_shoes_for_men_lightweight_soft_soled_mesh_shorts.html</loc>
