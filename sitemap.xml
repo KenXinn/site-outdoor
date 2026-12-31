@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T18:34:05+00:00</lastmod>
+    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T18:34:05+00:00</lastmod>
+    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T18:34:05+00:00</lastmod>
+    <lastmod>2026-12-31T02:24:02+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/running_shoes_for_men_lightweight_soft_soled_mesh_shorts.html</loc>
+    <lastmod>2026-12-31T01:15:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/running_shoes_for_men_lightweight_soft_soled_mesh_shorts.jpg</image:loc>
+      <image:title>Lightweight Men&#x27;s Running Shoes Buyer&#x27;s Guide and Overview #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/gr02_gravel_bike_frame_700c_aluminum_alloy.html</loc>
+    <lastmod>2026-12-31T01:03:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/gr02_gravel_bike_frame_700c_aluminum_alloy.jpg</image:loc>
+      <image:title>Build Your Own Gravel Bike with the GR02 700C Aluminium Frame</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/electric_bike_350w_42v_12ah_30ah_battery_7_speed.html</loc>
