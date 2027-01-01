@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
+    <lastmod>2027-01-01T02:23:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
+    <lastmod>2027-01-01T02:23:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T14:23:58+00:00</lastmod>
+    <lastmod>2027-01-01T02:23:55+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/kids_rechargeable_video_walkie_talkies.html</loc>
+    <lastmod>2027-01-01T01:07:38+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/kids_rechargeable_video_walkie_talkies.jpg</image:loc>
+      <image:title>Looking for Kids Video Walkie Talkies? Compare This Rechargeable Pair</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/mesh_sports_running_shoes_casual_breathable.html</loc>
+    <lastmod>2026-12-31T23:10:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/mesh_sports_running_shoes_casual_breathable.jpg</image:loc>
+      <image:title>Mesh Running Shoes Buyer’s Guide and Closer Look</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/kids_7_speed_mountain_bike.html</loc>
