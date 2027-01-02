@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://outdoor.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-02T02:24:07+00:00</lastmod>
+    <lastmod>2027-01-02T14:24:07+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-02T02:24:07+00:00</lastmod>
+    <lastmod>2027-01-02T14:24:07+00:00</lastmod>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-02T02:24:07+00:00</lastmod>
+    <lastmod>2027-01-02T14:24:07+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/obx_15000w_adult_electric_mountain_bike.html</loc>
+    <lastmod>2027-01-02T13:14:13+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/obx_15000w_adult_electric_mountain_bike.jpg</image:loc>
+      <image:title>Looking for an Electric Mountain Bike? Check Out This OBX E-Bike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://outdoor.sengkunidev.web.id/p/20_inch_6_speed_folding_bike_shorts.html</loc>
+    <lastmod>2027-01-02T12:47:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://outdoor.sengkunidev.web.id/images/20_inch_6_speed_folding_bike_shorts.jpg</image:loc>
+      <image:title>20-Inch 6-Speed Folding Bike — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://outdoor.sengkunidev.web.id/p/nathaniel_syr09_adult_electric_bike_dual_motor_shorts.html</loc>
